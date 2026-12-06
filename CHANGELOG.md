@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.2](https://github.com/schuby-doo/system_sensors/compare/v1.3.1...v1.3.2) (2026-12-06)
+
+
+### Bug Fixes
+
+* docker_compose_v1 for local testing ([f60c3d2](https://github.com/schuby-doo/system_sensors/commit/f60c3d23e4db7d51e92e59fd4ebe87e0ea6ed910))
+
 ## [1.3.1](https://github.com/schuby-doo/system_sensors/compare/v1.3.0...v1.3.1) (2026-11-19)
 
 
