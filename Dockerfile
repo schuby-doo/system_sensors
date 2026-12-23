@@ -1,4 +1,4 @@
-FROM python:3.15.2-alpine3.24
+FROM python:3.15.3-alpine3.24
 LABEL org.opencontainers.image.source="https://github.com/schuby-doo/system_sensors"
 
 ENV YES_YOU_ARE_IN_A_CONTAINER=True
