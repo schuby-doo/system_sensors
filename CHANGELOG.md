@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.4](https://github.com/schuby-doo/system_sensors/compare/v1.3.3...v1.3.4) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** trigger releases for dependency updates ([6949544](https://github.com/schuby-doo/system_sensors/commit/6949544d4a3c562353187a31bde49ad4ef6c43a7))
+
 ## [1.3.3](https://github.com/schuby-doo/system_sensors/compare/v1.3.2...v1.3.3) (2026-12-26)
 
 
