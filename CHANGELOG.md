@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.3](https://github.com/schuby-doo/system_sensors/compare/v1.3.2...v1.3.3) (2026-12-26)
+
+
+### Bug Fixes
+
+* update Python manualy ([f6ce9c4](https://github.com/schuby-doo/system_sensors/commit/f6ce9c406606ff223b57a7a5a54b46d9493a355e))
+
 ## [1.3.2](https://github.com/schuby-doo/system_sensors/compare/v1.3.1...v1.3.2) (2026-12-06)
 
 
