@@ -11,6 +11,8 @@ updates:
     #   versions:
     #     - ">= 3.11"
     open-pull-requests-limit: 5
+    commit-message:
+      prefix: "fix(deps)"
 
   # Python dependencies aus requirements.txt
   - package-ecosystem: "pip"
@@ -18,6 +20,8 @@ updates:
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 5
+    commit-message:
+      prefix: "fix(deps)"
 
   # GitHub Actions selbst aktuell halten
   - package-ecosystem: "github-actions"
@@ -25,3 +29,5 @@ updates:
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 5
+    commit-message:
+      prefix: "fix(deps)"
